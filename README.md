@@ -283,7 +283,7 @@ Source Code: [https://github.com/karishmakumari29/business-pluse-](https://githu
 
 Explore the interactive BusinessPulse dashboard online:
 
-**[Launch BusinessPulse Dashboard](PASTE_YOUR_STREAMLIT_LINK_HERE)**
+**[Launch BusinessPulse Dashboard](https://cgjwwwqsepengfuzaqn2ud.streamlit.app//)**
 
 The dashboard allows users to explore business KPIs, revenue trends, product performance, customer segmentation and payment status using simulated e-commerce data.
 
