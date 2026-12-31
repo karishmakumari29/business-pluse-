@@ -1,6 +1,6 @@
 # BusinessPulse – Business Health & Performance Intelligence System
 
-\<p align="center">   \<strong>Transforming Business Data into Meaningful Insights\</strong> \</p>
+
 
 BusinessPulse is an interactive business analytics dashboard developed using Python, Streamlit, Pandas and Plotly. It analyses e-commerce order data to help understand business performance, revenue trends, product performance, customer purchasing behaviour and payment status.
 
